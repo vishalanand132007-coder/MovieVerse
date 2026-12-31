@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the latest movies, explore genres and find your next favourite film.">
+    <title>MovieVerse | Latest Movies</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header class="header">
+        <nav class="navbar" aria-label="Main navigation">
+            <a href="#home" class="logo"><span>Movie</span>Verse</a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#movies">Movies</a></li>
+                <li><a href="#genres">Genres</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <h1>Your next favourite movie is playing.</h1>
+            <p>Christmas 2026 releases, recent hits and blockbusters worth a rewatch.</p>
+            <form class="search-box" role="search">
+                <label for="movie-search" class="visually-hidden">Search movies</label>
+                <input type="search" id="movie-search" placeholder="Search a movie title">
+                <button type="submit">Search</button>
+            </form>
+        </section>
+
+        <section class="section-container" id="genres">
+            <h2>Genres</h2>
+            <div class="genre-grid">
+                <button type="button" class="genre-card" data-genre="">All movies</button>
+                <button type="button" class="genre-card" data-genre="Action">🎬 Action</button>
+                <button type="button" class="genre-card" data-genre="Sci-Fi">🚀 Sci-Fi</button>
+                <button type="button" class="genre-card" data-genre="Comedy">😂 Comedy</button>
+                <button type="button" class="genre-card" data-genre="Romance">❤️ Romance</button>
+                <button type="button" class="genre-card" data-genre="Thriller">🕵️ Thriller</button>
+                <button type="button" class="genre-card" data-genre="Family">👨‍👩‍👧 Family</button>
+            </div>
+        </section>
+
+        <section class="section-container" id="movies">
+            <h2>Latest and popular movies</h2>
+            <div class="movie-grid">
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Avengers: Doomsday">
+                        <img src="posters/Avengers Doomsday.jpg" alt="Avengers: Doomsday poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Avengers: Doomsday</h3>
+                    <p>Action, superhero</p>
+                    <p class="date">Released 17 Dec 2026</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Dune: Part Three">
+                        <img src="posters/Dune Part Three.jpg" alt="Dune: Part Three poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Dune: Part Three</h3>
+                    <p>Sci-Fi, adventure</p>
+                    <p class="date">Released 18 Dec 2026</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="King">
+                        <img src="posters/king.jpg" alt="King poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>King</h3>
+                    <p>Action, thriller</p>
+                    <p class="date">Released 24 Dec 2026</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Reality">
+                        <img src="posters/Reality.jpg" alt="Reality poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Reality</h3>
+                    <p>Comedy, romance, family</p>
+                    <p class="date">Released 25 Dec 2026</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Jumanji: Open World">
+                        <img src="posters/Jumanji Open World.jpg" alt="Jumanji: Open World poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Jumanji: Open World</h3>
+                    <p>Action, comedy</p>
+                    <p class="date">Released 25 Dec 2026</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Spider-Man: Brand New Day">
+                        <img src="posters/Spider-Man Brand New Day.jpg" alt="Spider-Man: Brand New Day poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Spider-Man: Brand New Day</h3>
+                    <p>Action, superhero</p>
+                    <p class="date">Released 31 Jul 2026</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Dude">
+                        <img src="posters/dude.jpg" alt="Dude poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Dude</h3>
+                    <p>Comedy, romance</p>
+                    <p class="date">Released 17 Oct 2025</p>
+                </article>
+
+                <article class="movie-card">
+                    <div class="movie-poster" data-title="Salaar: Part 1 – Ceasefire">
+                        <img src="posters/Salaar Part 1 – Ceasefire.jpg" alt="Salaar: Part 1 – Ceasefire poster" loading="lazy" onerror="this.remove()">
+                    </div>
+                    <h3>Salaar: Part 1 – Ceasefire</h3>
+                    <p>Action, thriller</p>
+                    <p class="date">Released 22 Dec 2023</p>
+                </article>
+
+            </div>
+            <p id="empty" hidden>No movies match. Try another title or choose All movies.</p>
+        </section>
+
+        <section class="section-container about" id="about">
+            <h2>Every movie has a story.</h2>
+            <p>MovieVerse helps you explore Hollywood and Indian cinema and find films worth watching.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#home" class="logo"><span>Movie</span>Verse</a>
+        <p>© 2026 MovieVerse. All rights reserved.</p>
+        <a href="#home">Back to top ↑</a>
+    </footer>
+
+    <script>
+        const cards = document.querySelectorAll('.movie-card');
+        const input = document.querySelector('#movie-search');
+
+        function filter(text, genre) {
+            let shown = 0;
+            cards.forEach(card => {
+                const title = card.querySelector('h3').textContent.toLowerCase();
+                const tags = card.querySelector('p').textContent.toLowerCase();
+                card.hidden = !(title.includes(text.toLowerCase()) && tags.includes(genre.toLowerCase()));
+                if (!card.hidden) shown++;
+            });
+            document.querySelector('#empty').hidden = shown > 0;
+        }
+
+        input.addEventListener('input', () => filter(input.value.trim(), ''));
+        document.querySelector('.search-box').addEventListener('submit', e => {
+            e.preventDefault();
+            filter(input.value.trim(), '');
+            document.querySelector('#movies').scrollIntoView();
+        });
+        document.querySelectorAll('.genre-card').forEach(button =>
+            button.addEventListener('click', () => {
+                input.value = '';
+                filter('', button.dataset.genre);
+                document.querySelector('#movies').scrollIntoView();
+            }));
+    </script>
+</body>
+</html>
